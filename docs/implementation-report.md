@@ -1,6 +1,6 @@
 # Implementation report
 
-Date: 25 December 2026. Branch: `feat/product-transformation`. Nothing is committed. The original code is on `main`.
+Date: 25 December 2026. Branch: `feat/product-transformation`. The original code is at commit `ca2740f`.
 
 ## 1. Original architecture and its issues
 

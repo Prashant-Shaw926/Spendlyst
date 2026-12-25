@@ -1,6 +1,6 @@
 # Spendlyst transformation: audit and plan
 
-Branch: `feat/product-transformation`. Original code: `main`.
+Branch: `feat/product-transformation`. Original code: commit `ca2740f`.
 
 ## Audit
 
